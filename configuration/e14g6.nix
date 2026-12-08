@@ -9,6 +9,8 @@
     options rtw89_core disable_ps_mode=y
   '';
 
+  boot.zswap.enable = true;
+
   services.udev.extraHwdb =
     ''
       evdev:name:AT Translated Set 2 keyboard:*
