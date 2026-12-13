@@ -1,6 +1,10 @@
 { inputs, pkgs, config, username, ... }:
 
 {
+  imports = [
+    ./persist.nix
+  ];
+
   home.username = username;
   home.homeDirectory = "/home/${username}";
   home.uid = 1000;
