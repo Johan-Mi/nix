@@ -84,44 +84,6 @@
     MOZ_USE_XINPUT2 = 1; # Firefox touchpad gestures
   };
 
-  programs.alacritty = {
-    enable = true;
-    settings = {
-      colors = {
-        cursor.cursor = "#61afef";
-        cursor.text = "#020202";
-        normal = {
-          black = "#020202";
-          blue = "#61afef";
-          cyan = "#56b6c2";
-          green = "#98c379";
-          magenta = "#c678dd";
-          red = "#e06c75";
-          white = "#eeeeee";
-          yellow = "#d19a66";
-        };
-        primary = {
-          background = "#020202";
-          foreground = "#eeeeee";
-        };
-      };
-      cursor.style = {
-        blinking = "Never";
-        shape = "Beam";
-      };
-      font.size = 11;
-      font.normal.family = "Iosevka Term SS05";
-      keyboard.bindings = [
-        { action = "Paste"; key = "V"; mods = "Alt"; }
-        { action = "Copy"; key = "C"; mods = "Alt"; }
-        { action = "ScrollLineUp"; key = "K"; mods = "Alt"; }
-        { action = "ScrollLineDown"; key = "J"; mods = "Alt"; }
-        { action = "ScrollHalfPageUp"; key = "U"; mods = "Alt"; }
-        { action = "ScrollHalfPageDown"; key = "D"; mods = "Alt"; }
-      ];
-    };
-  };
-
   programs.firefox = {
     enable = true;
     profiles.default = {
@@ -148,6 +110,42 @@
     configPath = "${config.xdg.configHome}/mozilla/firefox";
   };
   home.file.".mozilla/native-messaging-hosts".enable = false;
+
+  programs.foot = {
+    enable = true;
+    settings = {
+      main = {
+        font = "Iosevka Term SS05:size=11";
+        pad = "0x0";
+        underline-offset = 0.5;
+      };
+      cursor = {
+        style = "beam";
+        beam-thickness = 1;
+      };
+      colors-dark = {
+        background = "000000";
+        foreground = "eeeeee";
+        cursor = "000000 61afef";
+        regular0 = "000000";
+        regular1 = "e06c75";
+        regular2 = "98c379";
+        regular3 = "d19a66";
+        regular4 = "61afef";
+        regular5 = "c678dd";
+        regular6 = "56b6c2";
+        regular7 = "eeeeee";
+      };
+      key-bindings = {
+        scrollback-up-half-page = "Alt+u";
+        scrollback-down-half-page = "Alt+d";
+        scrollback-up-line = "Alt+k";
+        scrollback-down-line = "Alt+j";
+        clipboard-copy = "Alt+c";
+        clipboard-paste = "Alt+v";
+      };
+    };
+  };
 
   programs.mpv = {
     enable = true;

@@ -5,7 +5,7 @@ hl.monitor({
     scale = "1.2",
 })
 
-local terminal = "alacritty"
+local terminal = "foot"
 local menu = "rofi -show run"
 
 hl.window_rule({
