@@ -126,15 +126,7 @@
       colors-dark = {
         background = "000000";
         foreground = "eeeeee";
-        cursor = "000000 61afef";
-        regular0 = "000000";
-        regular1 = "e06c75";
-        regular2 = "98c379";
-        regular3 = "d19a66";
-        regular4 = "61afef";
-        regular5 = "c678dd";
-        regular6 = "56b6c2";
-        regular7 = "eeeeee";
+        cursor = "000000 24acd4";
       };
       key-bindings = {
         scrollback-up-half-page = "Alt+u";
