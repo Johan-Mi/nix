@@ -1,6 +1,6 @@
 "constant.character.escape".modifiers = ["italic"]
 "diagnostic.error".underline = { color = "red", style = "curl" }
-"diagnostic.hint".underline = { color = "blue", style = "curl" }
+"diagnostic.hint".bg = "bgblue"
 "diagnostic.warning".underline = { color = "yellow", style = "curl" }
 "diff.delta".fg = "blue"
 "diff.minus".fg = "red"
@@ -31,6 +31,7 @@ variable.modifiers = ["italic"]
 warning.fg = "yellow"
 
 [palette]
+bgblue = "#18252d"
 blue = "#87cefa" # LightSkyBlue
 gray = "#778899" # SlateGray
 green = "#90ee90" # LightGreen
