@@ -138,6 +138,8 @@
         "(" = [ "goto_prev_diag" "code_action" ];
         ")" = [ "goto_next_diag" "code_action" ];
         "\\" = "make_search_word_bounded";
+        m.o = "@ms<lt>iOption<esc>";
+        m.S = "@ms(iSome<esc>";
       };
       keys.normal.space = {
         q.q = ":xa";
