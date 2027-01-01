@@ -6,6 +6,9 @@
     pkgs.cryptsetup
     pkgs.brightnessctl
     pkgs.grim
+    (pkgs.iosevka-bin.override {
+      variant = "SGr-IosevkaTermSS05";
+    })
     pkgs.libnotify
     (pkgs.writeShellApplication {
       name = "minecraft-beta";
@@ -42,6 +45,8 @@
       nativeBuildInputs = [ pkgs.pkg-config ];
     }))
   ];
+
+  fonts.fontconfig.enable = true;
 
   xdg.desktopEntries.firefox-private = {
     name = "Firefox (private)";

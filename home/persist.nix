@@ -8,7 +8,6 @@ let persist = p: {
   home.file.Repos = persist "repos";
   xdg.dataFile = {
     Baba_Is_You = persist "baba-is-you";
-    fonts = persist "fonts";
     games = persist "games";
     minecraft = persist "minecraft";
     PrismLauncher = persist "prism-launcher";
